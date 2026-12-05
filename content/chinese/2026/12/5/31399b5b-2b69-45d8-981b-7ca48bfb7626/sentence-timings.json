@@ -1,0 +1,143 @@
+{
+  "version": 2,
+  "sentences": [
+    {
+      "start": 0.08,
+      "hanzi": "小明和丽丽早上六点就起床了。",
+      "pinyin": "Xiǎomíng hé Lìlì zǎoshang liù diǎn jiù qǐchuáng le.",
+      "english": "Xiaoming and Lili got up at six o'clock in the morning."
+    },
+    {
+      "start": 4.56,
+      "hanzi": "天气很冷，窗户上结满了白色的霜花。",
+      "pinyin": "Tiānqì hěn lěng, chuānghu shàng jié mǎn le báisè de shuānghuā.",
+      "english": "The weather was very cold, and the windows were covered with white frost flowers."
+    },
+    {
+      "start": 9.52,
+      "hanzi": "丽丽对小明说：“小明，你快看，窗户上有好多白色的花！”",
+      "pinyin": "Lìlì duì Xiǎomíng shuō: \"Xiǎomíng, nǐ kuài kàn, chuānghu shàng yǒu hǎo duō báisè de huā!\"",
+      "english": "Lili said to Xiaoming, \"Xiaoming, look quickly! There are so many white flowers on the window!\""
+    },
+    {
+      "start": 15.92,
+      "hanzi": "小明走过去，高兴地说：“真的！这些是霜花，好漂亮啊！”",
+      "pinyin": "Xiǎomíng zǒu guòqù, gāoxìng de shuō: \"Zhēn de! Zhèxiē shì shuānghuā, hǎo piàoliang a!\"",
+      "english": "Xiaoming walked over and said happily, \"Really! These are frost flowers, so pretty!\""
+    },
+    {
+      "start": 22.29,
+      "hanzi": "丽丽说：“我们剪一些彩纸雪花，把房间变得更漂亮吧。”",
+      "pinyin": "Lìlì shuō: \"Wǒmen jiǎn yīxiē cǎizhǐ xuěhuā, bǎ fángjiān biàn de gèng piàoliang ba.\"",
+      "english": "Lili said, \"Let's cut some colored paper snowflakes and make the room even prettier.\""
+    },
+    {
+      "start": 28.61,
+      "hanzi": "小明说：“好主意！我去拿彩纸和剪刀。”",
+      "pinyin": "Xiǎomíng shuō: \"Hǎo zhǔyi! Wǒ qù ná cǎizhǐ hé jiǎndāo.\"",
+      "english": "Xiaoming said, \"Good idea! I'll go get the colored paper and scissors.\""
+    },
+    {
+      "start": 33.49,
+      "hanzi": "他们坐在桌子旁边，认真地剪了很多雪花。",
+      "pinyin": "Tāmen zuò zài zhuōzi pángbiān, rènzhēn de jiǎn le hěn duō xuěhuā.",
+      "english": "They sat at the table and carefully cut out many snowflakes."
+    },
+    {
+      "start": 38.53,
+      "hanzi": "有的雪花大，有的雪花小，都很好看。",
+      "pinyin": "Yǒude xuěhuā dà, yǒude xuěhuā xiǎo, dōu hěn hǎokàn.",
+      "english": "Some snowflakes were big, some were small, and they were all very pretty."
+    },
+    {
+      "start": 43.09,
+      "hanzi": "他们把雪花贴在墙上和窗户旁边。",
+      "pinyin": "Tāmen bǎ xuěhuā tiē zài qiáng shàng hé chuānghu pángbiān.",
+      "english": "They stuck the snowflakes on the wall and beside the window."
+    },
+    {
+      "start": 47.53,
+      "hanzi": "妈妈走进房间，笑着说：“你们做得真好！”",
+      "pinyin": "Māma zǒu jìn fángjiān, xiào zhe shuō: \"Nǐmen zuò de zhēn hǎo!\"",
+      "english": "Mom walked into the room and said with a smile, \"You did really well!\""
+    },
+    {
+      "start": 52.33,
+      "hanzi": "妈妈指着窗户上的霜花说：“你们知道吗？霜花和冬天有关。”",
+      "pinyin": "Māma zhǐ zhe chuānghu shàng de shuānghuā shuō: \"Nǐmen zhīdào ma? Shuānghuā hé dōngtiān yǒuguān.\"",
+      "english": "Mom pointed at the frost flowers on the window and said, \"Do you know? Frost flowers are related to winter.\""
+    },
+    {
+      "start": 58.97,
+      "hanzi": "她在一张纸上写了一个“冬”字。",
+      "pinyin": "Tā zài yī zhāng zhǐ shàng xiě le yī gè \"dōng\" zì.",
+      "english": "She wrote the character \"冬\" on a piece of paper."
+    },
+    {
+      "start": 62.41,
+      "hanzi": "妈妈教他们：“这个字读‘冬’，就是冬天的‘冬’。”",
+      "pinyin": "Māma jiāo tāmen: \"Zhège zì dú 'dōng', jiù shì dōngtiān de 'dōng'.\"",
+      "english": "Mom taught them, \"This character is read 'dong'; it is the 'dong' in winter.\""
+    },
+    {
+      "start": 67.39,
+      "hanzi": "丽丽说：“妈妈，我也想写这个字。”",
+      "pinyin": "Lìlì shuō: \"Māma, wǒ yě xiǎng xiě zhège zì.\"",
+      "english": "Lili said, \"Mom, I want to write this character too.\""
+    },
+    {
+      "start": 71.23,
+      "hanzi": "小明说：“我也要写！”",
+      "pinyin": "Xiǎomíng shuō: \"Wǒ yě yào xiě!\"",
+      "english": "Xiaoming said, \"I want to write it too!\""
+    },
+    {
+      "start": 74.03,
+      "hanzi": "他们跟着妈妈认真地写“冬”字。",
+      "pinyin": "Tāmen gēn zhe māma rènzhēn de xiě \"dōng\" zì.",
+      "english": "They followed their mom and carefully wrote the character \"冬\"."
+    },
+    {
+      "start": 77.55,
+      "hanzi": "妈妈写完字，又去厨房煮了热姜茶。",
+      "pinyin": "Māma xiě wán zì, yòu qù chúfáng zhǔ le rè jiāngchá.",
+      "english": "After Mom finished writing, she went to the kitchen to make hot ginger tea."
+    },
+    {
+      "start": 82.11,
+      "hanzi": "过了一会儿，妈妈拿来三杯热姜茶。",
+      "pinyin": "Guò le yīhuìr, māma ná lái sān bēi rè jiāngchá.",
+      "english": "After a while, Mom brought three cups of hot ginger tea."
+    },
+    {
+      "start": 85.95,
+      "hanzi": "妈妈说：“喝点热姜茶，身体会暖和起来。”",
+      "pinyin": "Māma shuō: \"Hē diǎn rè jiāngchá, shēntǐ huì nuǎnhuo qǐlái.\"",
+      "english": "Mom said, \"Drink some hot ginger tea, and your body will warm up.\""
+    },
+    {
+      "start": 90.91,
+      "hanzi": "他们喝着热姜茶，觉得全身都暖暖的。",
+      "pinyin": "Tāmen hē zhe rè jiāngchá, juéde quánshēn dōu nuǎnnuǎn de.",
+      "english": "They drank the hot ginger tea and felt warm all over."
+    },
+    {
+      "start": 95.23,
+      "hanzi": "房间里也有热姜茶的香味。",
+      "pinyin": "Fángjiān lǐ yě yǒu rè jiāngchá de xiāngwèi.",
+      "english": "The room also had the fragrance of hot ginger tea."
+    },
+    {
+      "start": 98.59,
+      "hanzi": "小明说：“今天早上真开心！”",
+      "pinyin": "Xiǎomíng shuō: \"Jīntiān zǎoshang zhēn kāixīn!\"",
+      "english": "Xiaoming said, \"This morning was really fun!\""
+    },
+    {
+      "start": 102.11,
+      "hanzi": "丽丽说：“是啊，我喜欢冬天！”",
+      "pinyin": "Lìlì shuō: \"Shì a, wǒ xǐhuān dōngtiān!\"",
+      "english": "Lili said, \"Yeah, I like winter!\""
+    }
+  ]
+}
