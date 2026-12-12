@@ -1,0 +1,149 @@
+{
+  "version": 2,
+  "sentences": [
+    {
+      "start": 0.24,
+      "hanzi": "冬至快到了，小明和丽丽去奶奶家帮忙。",
+      "pinyin": "Dōngzhì kuài dào le, Xiǎomíng hé Lìlì qù nǎinai jiā bāngmáng.",
+      "english": "The winter solstice was almost here, and Xiaoming and Lili went to Grandma's house to help."
+    },
+    {
+      "start": 5.6,
+      "hanzi": "奶奶笑着说：“你们来得正好，一起磨糯米粉吧。”",
+      "pinyin": "Nǎinai xiào zhe shuō: “Nǐmen lái de zhènghǎo, yīqǐ mò nuòmǐfěn ba.”",
+      "english": "Grandma smiled and said, “You came just at the right time. Let's grind glutinous rice flour together.”"
+    },
+    {
+      "start": 10.96,
+      "hanzi": "小明问：“奶奶，糯米粉怎么磨？”",
+      "pinyin": "Xiǎomíng wèn: “Nǎinai, nuòmǐfěn zěnme mò?”",
+      "english": "Xiaoming asked, “Grandma, how do you grind glutinous rice flour?”"
+    },
+    {
+      "start": 14.56,
+      "hanzi": "奶奶拿出糯米，放进石磨里。",
+      "pinyin": "Nǎinai ná chū nuòmǐ, fàng jìn shímò lǐ.",
+      "english": "Grandma took out the glutinous rice and put it into the stone mill."
+    },
+    {
+      "start": 18.4,
+      "hanzi": "小明和丽丽一起推石磨，白白的糯米粉慢慢出来了。",
+      "pinyin": "Xiǎomíng hé Lìlì yīqǐ tuī shímò, báibái de nuòmǐfěn mànmàn chūlái le.",
+      "english": "Xiaoming and Lili pushed the stone mill together, and white glutinous rice flour slowly came out."
+    },
+    {
+      "start": 24.25,
+      "hanzi": "丽丽说：“我闻到米的香味了。”",
+      "pinyin": "Lìlì shuō: “Wǒ wén dào mǐ de xiāngwèi le.”",
+      "english": "Lili said, “I can smell the fragrance of the rice.”"
+    },
+    {
+      "start": 28.25,
+      "hanzi": "小明说：“我也是。”",
+      "pinyin": "Xiǎomíng shuō: “Wǒ yě shì.”",
+      "english": "Xiaoming said, “Me too.”"
+    },
+    {
+      "start": 30.97,
+      "hanzi": "奶奶把糯米粉放在大碗里，加一点水，揉成面团。",
+      "pinyin": "Nǎinai bǎ nuòmǐfěn fàng zài dà wǎn lǐ, jiā yīdiǎn shuǐ, róu chéng miàntuán.",
+      "english": "Grandma put the glutinous rice flour in a big bowl, added a little water, and kneaded it into dough."
+    },
+    {
+      "start": 36.49,
+      "hanzi": "奶奶说：“现在我们来包芝麻汤圆。”",
+      "pinyin": "Nǎinai shuō: “Xiànzài wǒmen lái bāo zhīma tāngyuán.”",
+      "english": "Grandma said, “Now let's make sesame tangyuan.”"
+    },
+    {
+      "start": 40.89,
+      "hanzi": "丽丽拿一小块面团，用手压平，放上芝麻馅。",
+      "pinyin": "Lìlì ná yī xiǎo kuài miàntuán, yòng shǒu yā píng, fàng shàng zhīma xiàn.",
+      "english": "Lili took a small piece of dough, flattened it with her hand, and put sesame filling on it."
+    },
+    {
+      "start": 46.41,
+      "hanzi": "小明也学着她的样子包汤圆。",
+      "pinyin": "Xiǎomíng yě xué zhe tā de yàngzi bāo tāngyuán.",
+      "english": "Xiaoming also followed her example and made tangyuan."
+    },
+    {
+      "start": 49.8,
+      "hanzi": "小明包的第一个汤圆不太圆，丽丽笑着说：“你的汤圆像小船。”",
+      "pinyin": "Xiǎomíng bāo de dì yī gè tāngyuán bù tài yuán, Lìlì xiào zhe shuō: “Nǐ de tāngyuán xiàng xiǎo chuán.”",
+      "english": "The first tangyuan Xiaoming made was not very round. Lili laughed and said, “Your tangyuan looks like a little boat.”"
+    },
+    {
+      "start": 57.32,
+      "hanzi": "他们一边包汤圆，一边听奶奶讲故事。",
+      "pinyin": "Tāmen yībiān bāo tāngyuán, yībiān tīng nǎinai jiǎng gùshi.",
+      "english": "While making tangyuan, they listened to Grandma tell a story."
+    },
+    {
+      "start": 61.88,
+      "hanzi": "奶奶说：“冬至这一天，家家户户吃汤圆。汤圆是圆的，代表全家团圆。”",
+      "pinyin": "Nǎinai shuō: “Dōngzhì zhè yī tiān, jiājiā hùhù chī tāngyuán. Tāngyuán shì yuán de, dàibiǎo quánjiā tuányuán.”",
+      "english": "Grandma said, “On the winter solstice, every household eats tangyuan. Tangyuan are round, representing the whole family's reunion.”"
+    },
+    {
+      "start": 69.4,
+      "hanzi": "小明问：“为什么吃汤圆代表团圆？”",
+      "pinyin": "Xiǎomíng wèn: “Wèishénme chī tāngyuán dàibiǎo tuányuán?”",
+      "english": "Xiaoming asked, “Why does eating tangyuan represent reunion?”"
+    },
+    {
+      "start": 73.24,
+      "hanzi": "奶奶回答：“因为汤圆是圆的，家人就能在一起，生活也圆满。”",
+      "pinyin": "Nǎinai huídá: “Yīnwèi tāngyuán shì yuán de, jiārén jiù néng zài yīqǐ, shēnghuó yě yuánmǎn.”",
+      "english": "Grandma answered, “Because tangyuan are round, family members can be together, and life is also complete and harmonious.”"
+    },
+    {
+      "start": 80.68,
+      "hanzi": "丽丽说：“我希望我们一家人永远在一起。”",
+      "pinyin": "Lìlì shuō: “Wǒ xīwàng wǒmen yī jiā rén yǒngyuǎn zài yīqǐ.”",
+      "english": "Lili said, “I hope our family will be together forever.”"
+    },
+    {
+      "start": 85.16,
+      "hanzi": "小明也说：“我也是，咱们每年冬至都一起包汤圆。”",
+      "pinyin": "Xiǎomíng yě shuō: “Wǒ yě shì, zánmen měi nián Dōngzhì dōu yīqǐ bāo tāngyuán.”",
+      "english": "Xiaoming also said, “Me too. Every winter solstice, let's make tangyuan together.”"
+    },
+    {
+      "start": 91.32,
+      "hanzi": "汤圆包好了，奶奶把汤圆放进锅里煮。",
+      "pinyin": "Tāngyuán bāo hǎo le, nǎinai bǎ tāngyuán fàng jìn guō lǐ zhǔ.",
+      "english": "When the tangyuan were made, Grandma put them in a pot to boil."
+    },
+    {
+      "start": 95.72,
+      "hanzi": "不一会儿，热腾腾的汤圆浮上来了。",
+      "pinyin": "Bù yīhuìr, rè téngténg de tāngyuán fú shànglái le.",
+      "english": "After a while, the steaming hot tangyuan floated to the surface."
+    },
+    {
+      "start": 99.72,
+      "hanzi": "小明和丽丽吃着自己包的汤圆，心里又甜又暖。",
+      "pinyin": "Xiǎomíng hé Lìlì chī zhe zìjǐ bāo de tāngyuán, xīn li yòu tián yòu nuǎn.",
+      "english": "Xiaoming and Lili ate the tangyuan they had made, feeling sweet and warm inside."
+    },
+    {
+      "start": 105.48,
+      "hanzi": "奶奶说：“吃了汤圆，我们又长了一岁，要更懂事。”",
+      "pinyin": "Nǎinai shuō: “Chī le tāngyuán, wǒmen yòu zhǎng le yī suì, yào gèng dǒngshì.”",
+      "english": "Grandma said, “After eating tangyuan, we have grown one year older and should be more sensible.”"
+    },
+    {
+      "start": 111.4,
+      "hanzi": "小明点头说：“明年冬至，我还要来帮奶奶磨粉、包汤圆。”",
+      "pinyin": "Xiǎomíng diǎntóu shuō: “Míngnián Dōngzhì, wǒ hái yào lái bāng nǎinai mò fěn, bāo tāngyuán.”",
+      "english": "Xiaoming nodded and said, “Next winter solstice, I'll come again to help Grandma grind flour and make tangyuan.”"
+    },
+    {
+      "start": 117.37,
+      "hanzi": "丽丽笑着说：“我也来，我们一起过团圆节。”",
+      "pinyin": "Lìlì xiào zhe shuō: “Wǒ yě lái, wǒmen yīqǐ guò Tuányuánjié.”",
+      "english": "Lili smiled and said, “I'll come too. Let's celebrate the Reunion Festival together.”"
+    }
+  ]
+}
