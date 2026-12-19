@@ -1,0 +1,119 @@
+{
+  "version": 2,
+  "sentences": [
+    {
+      "start": 0.16,
+      "hanzi": "冬至那天，小明和丽丽帮奶奶做汤圆。",
+      "pinyin": "Dōngzhì nà tiān, Xiǎomíng hé Lìlì bāng nǎinai zuò tāngyuán.",
+      "english": "On the day of the winter solstice, Xiaoming and Lili helped Grandma make tangyuan."
+    },
+    {
+      "start": 7.04,
+      "hanzi": "奶奶把白色的米粉放在大碗里，加一点水，然后慢慢揉。",
+      "pinyin": "Nǎinai bǎ báisè de mǐfěn fàng zài dà wǎn lǐ, jiā yīdiǎn shuǐ, ránhòu mànmàn róu.",
+      "english": "Grandma put the white rice flour into a big bowl, added a little water, and then slowly kneaded it."
+    },
+    {
+      "start": 14,
+      "hanzi": "小明问：“奶奶，为什么今天要做汤圆呢？”",
+      "pinyin": "Xiǎomíng wèn: \"Nǎinai, wèishénme jīntiān yào zuò tāngyuán ne?\"",
+      "english": "Xiaoming asked, \"Grandma, why do we make tangyuan today?\""
+    },
+    {
+      "start": 20.08,
+      "hanzi": "奶奶笑着说：“因为今天是冬至。冬至是一年中白天最短、夜晚最长的一天。吃汤圆代表团圆，一家人在一起很温暖。”",
+      "pinyin": "Nǎinai xiàozhe shuō: \"Yīnwèi jīntiān shì Dōngzhì. Dōngzhì shì yī nián zhōng báitiān zuì duǎn, yèwǎn zuì cháng de yī tiān. Chī tāngyuán dàibiǎo tuányuán, yī jiā rén zài yīqǐ hěn wēnnuǎn.\"",
+      "english": "Grandma said with a smile, \"Because today is the winter solstice. The winter solstice is the day with the shortest daylight and the longest night of the year. Eating tangyuan represents reunion, and being together as a family is very warm.\""
+    },
+    {
+      "start": 36.34,
+      "hanzi": "丽丽说：“我最喜欢吃汤圆了！我要包一个圆圆的汤圆。”",
+      "pinyin": "Lìlì shuō: \"Wǒ zuì xǐhuān chī tāngyuán le! Wǒ yào bāo yī gè yuányuán de tāngyuán.\"",
+      "english": "Lili said, \"I love eating tangyuan the most! I want to make a perfectly round tangyuan.\""
+    },
+    {
+      "start": 43.54,
+      "hanzi": "小明说：“我包的汤圆像月亮吗？”",
+      "pinyin": "Xiǎomíng shuō: \"Wǒ bāo de tāngyuán xiàng yuèliang ma?\"",
+      "english": "Xiaoming said, \"Does the tangyuan I made look like the moon?\""
+    },
+    {
+      "start": 47.78,
+      "hanzi": "丽丽笑着说：“不像，像小小的球！不过我很喜欢。”",
+      "pinyin": "Lìlì xiàozhe shuō: \"Bù xiàng, xiàng xiǎoxiǎo de qiú! Bùguò wǒ hěn xǐhuān.\"",
+      "english": "Lili said with a smile, \"Not really, it looks like a tiny ball! But I like it a lot.\""
+    },
+    {
+      "start": 55.3,
+      "hanzi": "大家都笑了。",
+      "pinyin": "Dàjiā dōu xiào le.",
+      "english": "Everyone laughed."
+    },
+    {
+      "start": 57.07,
+      "hanzi": "奶奶把汤圆放进热水里煮。",
+      "pinyin": "Nǎinai bǎ tāngyuán fàng jìn rèshuǐ lǐ zhǔ.",
+      "english": "Grandma put the tangyuan into hot water to cook."
+    },
+    {
+      "start": 60.91,
+      "hanzi": "过了一会儿，汤圆浮上来了，热腾腾的。",
+      "pinyin": "Guò le yīhuìr, tāngyuán fú shànglái le, rèténgténg de.",
+      "english": "After a while, the tangyuan floated up, steaming hot."
+    },
+    {
+      "start": 66.19,
+      "hanzi": "晚上，全家人一起坐在桌子旁边吃汤圆。",
+      "pinyin": "Wǎnshàng, quán jiā rén yīqǐ zuò zài zhuōzi pángbiān chī tāngyuán.",
+      "english": "In the evening, the whole family sat together at the table eating tangyuan."
+    },
+    {
+      "start": 72.11,
+      "hanzi": "爸爸说：“今天的汤圆真好吃！”",
+      "pinyin": "Bàba shuō: \"Jīntiān de tāngyuán zhēn hǎochī!\"",
+      "english": "Dad said, \"Today's tangyuan is really delicious!\""
+    },
+    {
+      "start": 76.27,
+      "hanzi": "妈妈说：“是啊，里面甜甜的。”",
+      "pinyin": "Māma shuō: \"Shì a, lǐmiàn tiántián de.\"",
+      "english": "Mom said, \"Yes, the inside is sweet.\""
+    },
+    {
+      "start": 80.43,
+      "hanzi": "小明和丽丽闭上眼睛，许了一个愿。",
+      "pinyin": "Xiǎomíng hé Lìlì bì shàng yǎnjīng, xǔ le yī gè yuàn.",
+      "english": "Xiaoming and Lili closed their eyes and made a wish."
+    },
+    {
+      "start": 84.96,
+      "hanzi": "小明说：“我希望每天多一点点阳光。”",
+      "pinyin": "Xiǎomíng shuō: \"Wǒ xīwàng měitiān duō yīdiǎndiǎn yángguāng.\"",
+      "english": "Xiaoming said, \"I hope there is a little more sunshine every day.\""
+    },
+    {
+      "start": 90.24,
+      "hanzi": "丽丽说：“我也是，白天可以长一点，我们就可以多玩一会儿。”",
+      "pinyin": "Lìlì shuō: \"Wǒ yě shì, báitiān kěyǐ cháng yīdiǎn, wǒmen jiù kěyǐ duō wán yīhuìr.\"",
+      "english": "Lili said, \"Me too. If the daytime can be a little longer, we can play a little longer.\""
+    },
+    {
+      "start": 97.36,
+      "hanzi": "奶奶摸摸他们的头说：“你们真可爱。春天会来的，阳光也会越来越多的。”",
+      "pinyin": "Nǎinai mōmō tāmen de tóu shuō: \"Nǐmen zhēn kě'ài. Chūntiān huì lái de, yángguāng yě huì yuè lái yuè duō de.\"",
+      "english": "Grandma patted their heads and said, \"You are so cute. Spring will come, and there will be more and more sunshine.\""
+    },
+    {
+      "start": 106.16,
+      "hanzi": "全家人开心地吃着汤圆，心里都很温暖。",
+      "pinyin": "Quán jiā rén kāixīn de chī zhe tāngyuán, xīnlǐ dōu hěn wēnnuǎn.",
+      "english": "The whole family happily ate tangyuan, and everyone felt warm inside."
+    },
+    {
+      "start": 111.61,
+      "hanzi": "这个冬至，小明和丽丽觉得特别幸福。",
+      "pinyin": "Zhège Dōngzhì, Xiǎomíng hé Lìlì juéde tèbié xìngfú.",
+      "english": "This winter solstice, Xiaoming and Lili felt especially happy."
+    }
+  ]
+}
