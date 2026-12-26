@@ -1,0 +1,143 @@
+{
+  "version": 2,
+  "sentences": [
+    {
+      "start": 0.16,
+      "hanzi": "新年快到了，小明和丽丽想帮妈妈打扫房间，准备迎接新年。",
+      "pinyin": "Xīnnián kuài dào le, Xiǎomíng hé Lìlì xiǎng bāng māma dǎsǎo fángjiān, zhǔnbèi yíngjiē Xīnnián.",
+      "english": "The New Year was approaching, and Xiaoming and Lili wanted to help Mom clean the house and get ready to welcome the New Year."
+    },
+    {
+      "start": 10,
+      "hanzi": "小明对丽丽说：“我们先擦桌子吧。”",
+      "pinyin": "Xiǎomíng duì Lìlì shuō: \"Wǒmen xiān cā zhuōzi ba.\"",
+      "english": "Xiaoming said to Lili, \"Let's wipe the table first.\""
+    },
+    {
+      "start": 14.88,
+      "hanzi": "丽丽说：“好的，我来擦桌子。”",
+      "pinyin": "Lìlì shuō: \"Hǎo de, wǒ lái cā zhuōzi.\"",
+      "english": "Lili said, \"Okay, I'll wipe the table.\""
+    },
+    {
+      "start": 18.72,
+      "hanzi": "小明先擦桌子，丽丽擦椅子。",
+      "pinyin": "Xiǎomíng xiān cā zhuōzi, Lìlì cā yǐzi.",
+      "english": "Xiaoming wiped the table first, and Lili wiped the chairs."
+    },
+    {
+      "start": 22.4,
+      "hanzi": "他们做得很认真。",
+      "pinyin": "Tāmen zuò de hěn rènzhēn.",
+      "english": "They worked very carefully."
+    },
+    {
+      "start": 24.32,
+      "hanzi": "过了一会儿，小明看见墙上的旧日历。",
+      "pinyin": "Guò le yīhuìr, Xiǎomíng kànjiàn qiáng shàng de jiù rìlì.",
+      "english": "After a while, Xiaoming saw the old calendar on the wall."
+    },
+    {
+      "start": 28.79,
+      "hanzi": "他对丽丽说：“我们把旧日历换下来，好不好？”",
+      "pinyin": "Tā duì Lìlì shuō: \"Wǒmen bǎ jiù rìlì huàn xiàlái, hǎo bù hǎo?\"",
+      "english": "He said to Lili, \"Let's take down the old calendar, okay?\""
+    },
+    {
+      "start": 33.59,
+      "hanzi": "丽丽说：“好，我来帮你。”",
+      "pinyin": "Lìlì shuō: \"Hǎo, wǒ lái bāng nǐ.\"",
+      "english": "Lili said, \"Okay, I'll help you.\""
+    },
+    {
+      "start": 36.55,
+      "hanzi": "小明搬来一把椅子。",
+      "pinyin": "Xiǎomíng bān lái yī bǎ yǐzi.",
+      "english": "Xiaoming brought over a chair."
+    },
+    {
+      "start": 38.63,
+      "hanzi": "他站在椅子上，把旧日历拿下来。",
+      "pinyin": "Tā zhàn zài yǐzi shàng, bǎ jiù rìlì ná xiàlái.",
+      "english": "He stood on the chair and took down the old calendar."
+    },
+    {
+      "start": 42.23,
+      "hanzi": "丽丽把新日历给小明。",
+      "pinyin": "Lìlì bǎ xīn rìlì gěi Xiǎomíng.",
+      "english": "Lili gave the new calendar to Xiaoming."
+    },
+    {
+      "start": 44.71,
+      "hanzi": "小明把新日历挂到墙上。",
+      "pinyin": "Xiǎomíng bǎ xīn rìlì guà dào qiáng shàng.",
+      "english": "Xiaoming hung the new calendar on the wall."
+    },
+    {
+      "start": 47.51,
+      "hanzi": "他看着新日历说：“新日历真好看啊！”",
+      "pinyin": "Tā kàn zhe xīn rìlì shuō: \"Xīn rìlì zhēn hǎokàn a!\"",
+      "english": "He looked at the new calendar and said, \"The new calendar is so beautiful!\""
+    },
+    {
+      "start": 51.85,
+      "hanzi": "丽丽说：“我们再给爷爷奶奶做一张新年贺卡吧。”",
+      "pinyin": "Lìlì shuō: \"Wǒmen zài gěi yéye nǎinai zuò yī zhāng Xīnnián hèkǎ ba.\"",
+      "english": "Lili said, \"Let's also make a New Year card for Grandpa and Grandma.\""
+    },
+    {
+      "start": 56.73,
+      "hanzi": "小明高兴地说：“太好了！他们一定会很开心。”",
+      "pinyin": "Xiǎomíng gāoxìng de shuō: \"Tài hǎo le! Tāmen yīdìng huì hěn kāixīn.\"",
+      "english": "Xiaoming said happily, \"Great! They will definitely be very happy.\""
+    },
+    {
+      "start": 61.69,
+      "hanzi": "他们拿出纸和笔，一起画画、写字。",
+      "pinyin": "Tāmen ná chū zhǐ hé bǐ, yīqǐ huà huà, xiě zì.",
+      "english": "They took out paper and pens and drew and wrote together."
+    },
+    {
+      "start": 65.53,
+      "hanzi": "丽丽画了一朵红色的花。",
+      "pinyin": "Lìlì huà le yī duǒ hóngsè de huā.",
+      "english": "Lili drew a red flower."
+    },
+    {
+      "start": 67.85,
+      "hanzi": "小明写了“新年快乐”。",
+      "pinyin": "Xiǎomíng xiě le \"Xīnnián kuàilè\".",
+      "english": "Xiaoming wrote \"Happy New Year.\""
+    },
+    {
+      "start": 70.36,
+      "hanzi": "妈妈走过来看了看，说：“这张贺卡真漂亮，房间也很干净。”",
+      "pinyin": "Māma zǒu guòlái kàn le kàn, shuō: \"Zhè zhāng hèkǎ zhēn piàoliang, fángjiān yě hěn gānjìng.\"",
+      "english": "Mom walked over, took a look, and said, \"This card is really beautiful, and the room is very clean too.\""
+    },
+    {
+      "start": 77.64,
+      "hanzi": "小明和丽丽把贺卡放在桌子上，准备送给爷爷奶奶。",
+      "pinyin": "Xiǎomíng hé Lìlì bǎ hèkǎ fàng zài zhuōzi shàng, zhǔnbèi sòng gěi yéye nǎinai.",
+      "english": "Xiaoming and Lili placed the card on the table, ready to give it to Grandpa and Grandma."
+    },
+    {
+      "start": 83.16,
+      "hanzi": "晚上，小明对丽丽说：“今天虽然很累，但是我很开心。”",
+      "pinyin": "Wǎnshang, Xiǎomíng duì Lìlì shuō: \"Jīntiān suīrán hěn lèi, dànshì wǒ hěn kāixīn.\"",
+      "english": "In the evening, Xiaoming said to Lili, \"I'm very tired today, but I'm very happy.\""
+    },
+    {
+      "start": 89.56,
+      "hanzi": "丽丽笑着说：“我也是。”",
+      "pinyin": "Lìlì xiào zhe shuō: \"Wǒ yě shì.\"",
+      "english": "Lili said with a smile, \"Me too.\""
+    },
+    {
+      "start": 92.44,
+      "hanzi": "一家人都在为新年做准备，房间里又干净又舒服。",
+      "pinyin": "Yī jiā rén dōu zài wèi Xīnnián zuò zhǔnbèi, fángjiān lǐ yòu gānjìng yòu shūfu.",
+      "english": "The whole family was preparing for the New Year, and the room was both clean and comfortable."
+    }
+  ]
+}
