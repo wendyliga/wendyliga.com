@@ -1,0 +1,143 @@
+{
+  "version": 2,
+  "sentences": [
+    {
+      "start": 0.56,
+      "hanzi": "腊八节那天早上，小明和丽丽起得很早。",
+      "pinyin": "Làbājié nà tiān zǎoshang, Xiǎomíng hé Lìlì qǐ de hěn zǎo.",
+      "english": "On the morning of the Laba Festival, Xiaoming and Lili got up very early."
+    },
+    {
+      "start": 5.76,
+      "hanzi": "他们看见妈妈在厨房里准备东西。",
+      "pinyin": "Tāmen kànjiàn māma zài chúfáng lǐ zhǔnbèi dōngxi.",
+      "english": "They saw Mom preparing things in the kitchen."
+    },
+    {
+      "start": 9.92,
+      "hanzi": "小明问：“妈妈，您在做什么？”",
+      "pinyin": "Xiǎomíng wèn: \"Māma, nín zài zuò shénme?\"",
+      "english": "Xiaoming asked, \"Mom, what are you doing?\""
+    },
+    {
+      "start": 14.56,
+      "hanzi": "妈妈笑着说：“今天是腊八节，我们要做腊八粥。”",
+      "pinyin": "Māma xiào zhe shuō: \"Jīntiān shì Làbājié, wǒmen yào zuò làbāzhōu.\"",
+      "english": "Mom said with a smile, \"Today is the Laba Festival, so we're going to make Laba porridge.\""
+    },
+    {
+      "start": 20.4,
+      "hanzi": "丽丽高兴地说：“太好了！我们可以帮忙吗？”",
+      "pinyin": "Lìlì gāoxìng de shuō: \"Tài hǎo le! Wǒmen kěyǐ bāngmáng ma?\"",
+      "english": "Lili said happily, \"Great! Can we help?\""
+    },
+    {
+      "start": 25.49,
+      "hanzi": "小明洗了米，丽丽把豆子和干果放在桌子上。",
+      "pinyin": "Xiǎomíng xǐ le mǐ, Lìlì bǎ dòuzi hé gānguǒ fàng zài zhuōzi shàng.",
+      "english": "Xiaoming washed the rice, and Lili put the beans and dried fruit on the table."
+    },
+    {
+      "start": 31.09,
+      "hanzi": "妈妈把米、豆子和干果放进锅里，加上水。",
+      "pinyin": "Māma bǎ mǐ, dòuzi hé gānguǒ fàng jìn guō lǐ, jiā shàng shuǐ.",
+      "english": "Mom put the rice, beans, and dried fruit into the pot and added water."
+    },
+    {
+      "start": 36.21,
+      "hanzi": "小明问：“妈妈，腊八粥要煮多长时间？”",
+      "pinyin": "Xiǎomíng wèn: \"Māma, làbāzhōu yào zhǔ duō cháng shíjiān?\"",
+      "english": "Xiaoming asked, \"Mom, how long does the Laba porridge need to cook?\""
+    },
+    {
+      "start": 41.25,
+      "hanzi": "妈妈说：“要煮一个小时，你们要有耐心。”",
+      "pinyin": "Māma shuō: \"Yào zhǔ yī gè xiǎoshí, nǐmen yào yǒu nàixīn.\"",
+      "english": "Mom said, \"It needs to cook for an hour. You need to be patient.\""
+    },
+    {
+      "start": 45.89,
+      "hanzi": "粥煮好了，妈妈给每人盛了一碗。",
+      "pinyin": "Zhōu zhǔ hǎo le, māma gěi měi rén chéng le yī wǎn.",
+      "english": "The porridge was ready, and Mom gave everyone a bowl."
+    },
+    {
+      "start": 49.71,
+      "hanzi": "小明喝了一口，说：“真好喝！”",
+      "pinyin": "Xiǎomíng hē le yī kǒu, shuō: \"Zhēn hǎo hē!\"",
+      "english": "Xiaoming took a sip and said, \"It's so good!\""
+    },
+    {
+      "start": 53.47,
+      "hanzi": "小明说：“李奶奶一个人在家，我们给她送一碗吧。”",
+      "pinyin": "Xiǎomíng shuō: \"Lǐ nǎinai yī gè rén zài jiā, wǒmen gěi tā sòng yī wǎn ba.\"",
+      "english": "Xiaoming said, \"Grandma Li is home alone. Let's bring her a bowl.\""
+    },
+    {
+      "start": 58.99,
+      "hanzi": "丽丽说：“好主意！我们把温暖的祝福也送给她。”",
+      "pinyin": "Lìlì shuō: \"Hǎo zhǔyi! Wǒmen bǎ wēnnuǎn de zhùfú yě sòng gěi tā.\"",
+      "english": "Lili said, \"Good idea! Let's send her our warm wishes too.\""
+    },
+    {
+      "start": 64.75,
+      "hanzi": "妈妈盛了一碗热热的腊八粥。",
+      "pinyin": "Māma chéng le yī wǎn rè rè de làbāzhōu.",
+      "english": "Mom served a bowl of hot Laba porridge."
+    },
+    {
+      "start": 67.95,
+      "hanzi": "小明和丽丽小心地端着碗，走到隔壁李奶奶家。",
+      "pinyin": "Xiǎomíng hé Lìlì xiǎoxīn de duān zhe wǎn, zǒu dào gébì Lǐ nǎinai jiā.",
+      "english": "Xiaoming and Lili carefully carried the bowl to Grandma Li's house next door."
+    },
+    {
+      "start": 73.66,
+      "hanzi": "李奶奶打开门，看见他们，非常高兴。",
+      "pinyin": "Lǐ nǎinai dǎkāi mén, kànjiàn tāmen, fēicháng gāoxìng.",
+      "english": "Grandma Li opened the door and was very happy to see them."
+    },
+    {
+      "start": 78.46,
+      "hanzi": "丽丽说：“李奶奶，这是我们做的腊八粥，送给您。”",
+      "pinyin": "Lìlì shuō: \"Lǐ nǎinai, zhè shì wǒmen zuò de làbāzhōu, sòng gěi nín.\"",
+      "english": "Lili said, \"Grandma Li, this is the Laba porridge we made. It's for you.\""
+    },
+    {
+      "start": 84.3,
+      "hanzi": "小明说：“祝您健康、平安，腊八节快乐！”",
+      "pinyin": "Xiǎomíng shuō: \"Zhù nín jiànkāng, píng'ān, Làbājié kuàilè!\"",
+      "english": "Xiaoming said, \"Wishing you health and peace, and a happy Laba Festival!\""
+    },
+    {
+      "start": 89.9,
+      "hanzi": "李奶奶接过碗，笑着说：“谢谢你们，你们真懂事。”",
+      "pinyin": "Lǐ nǎinai jiē guò wǎn, xiào zhe shuō: \"Xièxie nǐmen, nǐmen zhēn dǒngshì.\"",
+      "english": "Grandma Li took the bowl and said with a smile, \"Thank you. You are so thoughtful.\""
+    },
+    {
+      "start": 95.84,
+      "hanzi": "李奶奶喝了一口，说：“真暖和！”",
+      "pinyin": "Lǐ nǎinai hē le yī kǒu, shuō: \"Zhēn nuǎnhuo!\"",
+      "english": "Grandma Li took a sip and said, \"It's so warm!\""
+    },
+    {
+      "start": 99.76,
+      "hanzi": "小明和丽丽听了，心里也很开心。",
+      "pinyin": "Xiǎomíng hé Lìlì tīng le, xīnli yě hěn kāixīn.",
+      "english": "Xiaoming and Lili heard this and felt very happy too."
+    },
+    {
+      "start": 103.76,
+      "hanzi": "他们回到家，妈妈已经准备好了午饭。",
+      "pinyin": "Tāmen huí dào jiā, māma yǐjīng zhǔnbèi hǎo le wǔfàn.",
+      "english": "When they got home, Mom had already prepared lunch."
+    },
+    {
+      "start": 108.24,
+      "hanzi": "一家人坐在一起，度过了一个温暖的腊八节。",
+      "pinyin": "Yī jiā rén zuò zài yīqǐ, dùguò le yī gè wēnnuǎn de Làbājié.",
+      "english": "The whole family sat together and spent a warm Laba Festival."
+    }
+  ]
+}
